@@ -66,7 +66,7 @@ function saveItems() {
 }
 
 function loadItems() {
-    const oldItems = localStorage.getItem(storageKey, stringItems)
+    const oldItems = localStorage.getItem(storageKey)
 
     if (oldItems) {
         items = JSON.parse(oldItems)
